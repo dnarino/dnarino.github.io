@@ -1,7 +1,11 @@
 # David Salinas — personal site
 
-A fast, hand-built personal site for **David Salinas**, full-stack developer and AI engineer.
+A hand-built personal site for **David Salinas**, full-stack developer and AI engineer.
 No frameworks, no build step: one HTML file, one stylesheet, one small JS file.
+
+The design is a bilingual field edition: paper, ink, and one cobalt accent, with
+Spanish margin notes, figure plates, and a colophon. The featured specimen is a
+working ES/EN lesson mock for LinguApp.
 
 ## Preview
 
@@ -23,9 +27,9 @@ Then visit `http://localhost:5173`.
 .
 ├── index.html          # all content
 ├── styles.css          # design system + layout + responsive rules
-├── script.js           # menu, scroll reveals, tilt, clock, active nav
+├── script.js           # menu, ES/EN specimen, clock, active nav
 ├── assets/
-│   ├── avatar.jpg      # pulled from the GitHub profile
+│   ├── avatar.jpg      # portrait plate in About
 │   ├── og.png          # 1200×630 social preview
 │   └── favicon.svg
 └── robots.txt
@@ -38,16 +42,19 @@ Everything lives in plain HTML/CSS — search for these strings:
 | What | Where |
 |---|---|
 | Email address | `index.html` → `dnarino@gmail.com` (appears twice: `href` and label, plus the JSON-LD block) |
-| Availability text | "Open to select collaborations" and "Currently taking on select projects" |
-| LinguApp copy / mock | The `.featured` article — headline, bullets, tags, and the chat mock |
-| Project cards | `.project-grid` — title, description, tags, and the GitHub URL |
+| Availability text | "Open to select collaborations" and "Open to select projects" |
+| LinguApp copy | The `.featured` article — headline, bullets, spec sheet, and links |
+| Lesson specimen | `#specimen` — each translatable line carries `data-es` and `data-en` |
+| Project entries | `.entry` rows — title, description, stack, figure, and GitHub URL |
 | Links | GitHub, LinkedIn, and the SDD repo links |
-| Colors | `styles.css` → `:root` (`--lime`, `--ink`, `--paper`, …) |
-| Fonts | Google Fonts `<link>` in `index.html` + `--font-sans`, `--font-serif`, `--font-mono` |
-| Photo | Replace `assets/avatar.jpg` (square image works best) |
-| Social preview | Replace `assets/og.png`, then change the two `og:image` / `twitter:image` values to absolute URLs once the site has a domain |
+| Colors | `styles.css` → `:root` (`--paper`, `--ink`, `--cobalt`, …) |
+| Fonts | Google Fonts `<link>` in `index.html` + `--font-display`, `--font-serif`, `--font-mono` |
+| Photo | Replace `assets/avatar.jpg`; the About plate crops to 3:5 on desktop and 1:1 on mobile |
+| Social preview | Replace `assets/og.png`; the two `og:image` / `twitter:image` values already point to `https://dnarino.github.io/assets/og.png` |
 
-The avatar is the public GitHub avatar. For a personal site, a real portrait usually converts better — swap the file and keep the same name.
+The specimen is the only interactive element on the page. To change its default
+language, set `lang="en"` on `#specimen`, mark the EN button `aria-pressed="true"`,
+and translate the initial text in the markup.
 
 ## Deploy
 
@@ -73,10 +80,14 @@ publish directory is `.` and the build command can stay empty.
 ## Notes
 
 - Responsive from 360 px to ultrawide.
-- Respects `prefers-reduced-motion`.
+- Respects `prefers-reduced-motion`; the single load sequence is the only motion.
 - Keyboard-accessible menu with `inert` background handling and focus return.
 - Semantic landmarks, one `<h1>`, alt text, visible focus rings.
 - No trackers, no cookies, no external JS.
-- Fonts are loaded from Google Fonts; self-host them if you want zero third-party requests.
+- Fonts (Bricolage Grotesque, Newsreader, IBM Plex Mono) load from Google Fonts;
+  self-host them if you want zero third-party requests.
 
-The site copy is a starting point based on the public repos (`linguApp-web`, `sdd`, `Meeting_Hub`, `metar-reader`, `RestaurantSimilaritySearch_RAG`, `code_review_crew`). Adjust the LinguApp details to match the real product before publishing.
+The site copy is a starting point based on the public repos (`linguApp-web`, `sdd`,
+`Meeting_Hub`, `metar-reader`, `RestaurantSimilaritySearch_RAG`, `code_review_crew`).
+The LinguApp lesson and spec sheet are illustrative interpretations of the public
+repo's spec-driven workflow — adjust them to match the real product before publishing.

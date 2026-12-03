@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en" data-appearance="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>David Salinas — Liquid Glass edition</title>
+  <meta name="description" content="David Salinas is a full-stack developer and AI engineer in Bogotá. He builds web products, agentic workflows, and retrieval systems, from the data layer to the last pixel.">
+  <meta name="author" content="David Salinas">
+  <meta name="theme-color" content="#f2f4fa">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="David Salinas — full-stack developer and AI engineer">
+  <meta property="og:description" content="Web products, agentic workflows, and retrieval systems. Built from the data layer to the last pixel.">
+  <meta property="og:image" content="https://dnarino.github.io/v2/assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="David Salinas — Liquid Glass edition">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://dnarino.github.io/v2/assets/og.png">
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    document.documentElement.classList.add("js");
+    try {
+      var saved = localStorage.getItem("ds-appearance");
+      if (saved === "light" || saved === "dark" || saved === "tinted") {
+        document.documentElement.dataset.appearance = saved;
+      } else if (window.matchMedia("(prefers-color-scheme: dark)").matches) {
+        document.documentElement.dataset.appearance = "dark";
+      }
+    } catch (error) { /* storage may be unavailable; keep the light default */ }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "David Salinas",
+    "jobTitle": "Full-stack Developer & AI Engineer",
+    "email": "dnarino@gmail.com",
+    "address": { "@type": "PostalAddress", "addressLocality": "Bogotá", "addressCountry": "CO" },
+    "sameAs": [
+      "https://github.com/dnarino",
+      "https://www.linkedin.com/in/dnarinos/"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- The wallpaper sits behind every glass surface. Glass needs light and colour to refract. -->
+  <div class="wallpaper" aria-hidden="true">
+    <span class="field field-a"></span>
+    <span class="field field-b"></span>
+    <span class="field field-c"></span>
+    <span class="field field-d"></span>
+  </div>
+
+  <header class="masthead" id="site-header">
+    <div class="shell">
+      <!-- GlassEffectContainer: one shared glass plate, not four separate blurs. -->
+      <div class="glass-container nav-bar">
+        <a class="wordmark accentable" href="#top">David Salinas<span class="dot">.</span></a>
+        <nav class="nav" aria-label="Primary">
+          <a href="#work">Work</a>
+          <a href="#services">Services</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <!-- Rendering-mode control; the indicator morphs between the three states. -->
+        <div class="appearance-switch glass-interactive" role="group" aria-label="Appearance">
+          <span class="seg-indicator" aria-hidden="true"></span>
+          <button type="button" data-mode="light" aria-pressed="true" aria-label="Light appearance">
+            <span class="seg-icon" aria-hidden="true">☀</span><span class="seg-label">Light</span>
+          </button>
+          <button type="button" data-mode="dark" aria-pressed="false" aria-label="Dark appearance">
+            <span class="seg-icon" aria-hidden="true">☾</span><span class="seg-label">Dark</span>
+          </button>
+          <button type="button" data-mode="tinted" aria-pressed="false" aria-label="Tinted appearance">
+            <span class="seg-icon" aria-hidden="true">◆</span><span class="seg-label">Tinted</span>
+          </button>
+        </div>
+
+        <button class="menu-btn glass-interactive" id="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-nav" id="mobile-nav" inert>
+    <div class="glass-container mobile-nav-inner">
+      <nav aria-label="Mobile">
+        <a href="#work"><span>Work</span><span class="m-es" lang="es">Trabajo</span></a>
+        <a href="#services"><span>Services</span><span class="m-es" lang="es">Servicios</span></a>
+        <a href="#about"><span>About</span><span class="m-es" lang="es">Perfil</span></a>
+        <a href="#contact"><span>Contact</span><span class="m-es" lang="es">Contacto</span></a>
+      </nav>
+      <div class="mobile-nav-foot">
+        <a href="mailto:dnarino@gmail.com">dnarino@gmail.com</a>
+        <div>
+          <a href="https://github.com/dnarino" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://www.linkedin.com/in/dnarinos/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <main id="main" tabindex="-1">
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="top">
+      <div class="shell hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="live-dot" aria-hidden="true"></span>Open to select collaborations</p>
+
+          <h1 class="hero-title accentable">
+            Full-stack engineer<br>
+            <em>building intelligent products.</em>
+          </h1>
+
+          <p class="lede">I'm David Salinas. I design and ship web products, agentic workflows, and retrieval systems, from the data layer to the last pixel.</p>
+
+          <div class="glass-container hero-actions">
+            <a class="glass-btn prominent interactive" href="#work">See the work</a>
+            <a class="glass-btn interactive" href="mailto:dnarino@gmail.com">Email me</a>
+          </div>
+
+          <p class="stack-line"><span>Tools I reach for</span> TypeScript, Python, React, Next.js, FastAPI, Postgres, LangChain, ChromaDB, Supabase</p>
+        </div>
+
+        <figure class="hero-device">
+          <!-- One glass surface with a rounded-rect shape (.rect), tinted and interactive only where it reacts. -->
+          <div class="device glass rect">
+            <div class="device-chrome">
+              <span class="traffic" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="device-title">LinguApp</span>
+              <span class="device-badge">ES / EN</span>
+            </div>
+
+            <div class="lesson" id="specimen" lang="es">
+              <div class="lesson-top">
+                <p class="lesson-kicker" data-es="Lección 04" data-en="Lesson 04">Lección 04</p>
+                <div class="lang-switch glass-container interactive" role="group" aria-label="Lesson language">
+                  <button type="button" data-lang="es" aria-pressed="true">ES</button>
+                  <button type="button" data-lang="en" aria-pressed="false">EN</button>
+                </div>
+              </div>
+
+              <p class="lesson-title accentable" data-es="Pedir un café" data-en="Ordering coffee">Pedir un café</p>
+
+              <div class="chat">
+                <p class="bubble tutor" data-es="¿Qué te gustaría tomar?" data-en="What would you like to drink?">¿Qué te gustaría tomar?</p>
+                <p class="bubble learner" data-es="Yo quiero un café, por favor." data-en="I'd like a coffee, please.">Yo quiero un café, por favor.</p>
+
+                <div class="feedback">
+                  <p class="feedback-title accentable" data-es="Casi perfecto." data-en="Almost perfect.">Casi perfecto.</p>
+                  <p class="feedback-body" data-es="«Quisiera un café» suena más natural al pedir." data-en="“I'd like a coffee” sounds more natural when ordering.">«Quisiera un café» suena más natural al pedir.</p>
+                  <p class="feedback-tags">
+                    <span data-es="Gramática ✓" data-en="Grammar ✓">Gramática ✓</span>
+                    <span data-es="Tono ✓" data-en="Tone ✓">Tono ✓</span>
+                    <span>+12 XP</span>
+                  </p>
+                </div>
+              </div>
+
+              <p class="lesson-input" data-es="Responde en español…" data-en="Type your answer…">Responde en español…</p>
+            </div>
+          </div>
+          <figcaption>Fig. 1. Lección 04 — switch the language inside the lesson.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ================= WORK ================= -->
+    <section class="section work" id="work">
+      <div class="shell">
+        <header class="section-head">
+          <div>
+            <p class="section-kicker">Selected work</p>
+            <h2 class="accentable">Things I've<br><em>actually shipped.</em></h2>
+          </div>
+          <p>A language product, an AI meeting assistant, an aviation decoder, a retrieval demo, and a review crew.</p>
+        </header>
+
+        <!-- Single glass surface; the spec card inside is a plain inset, not a second backdrop-filter. -->
+        <article class="featured glass rect">
+          <div class="featured-copy">
+            <p class="featured-kicker"><span class="accentable">Featured product</span><span class="status-note"><i aria-hidden="true"></i>In development</span></p>
+            <h3 class="accentable">LinguApp</h3>
+            <p class="featured-sub">An AI-native language-learning product, built from the spec up.</p>
+            <p class="featured-text">I'm building the web foundation end to end: the landing experience, a validated waitlist, and the spec-first process that keeps the product shipping without the usual chaos.</p>
+            <ul class="featured-list">
+              <li>Astro and Tailwind front end, deployed on Vercel</li>
+              <li>Supabase-backed waitlist with server-side validation</li>
+              <li>Resend email flow and a documented SDD workflow</li>
+            </ul>
+            <p class="featured-stack">Astro, TypeScript, Supabase, Resend, AI</p>
+            <div class="featured-links glass-container">
+              <a class="glass-btn interactive" href="https://github.com/dnarino/linguApp-web" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+              <a class="glass-btn interactive" href="https://github.com/dnarino/sdd" target="_blank" rel="noopener noreferrer">Read the SDD process</a>
+            </div>
+          </div>
+
+          <figure class="featured-figure">
+            <div class="spec-card" lang="es">
+              <div class="spec-top">
+                <span class="spec-brand">LinguApp</span>
+                <span class="spec-doc">Especificación</span>
+                <span class="spec-ver">v1.0</span>
+              </div>
+              <span class="spec-stamp">Aprobada</span>
+              <dl class="spec-rows">
+                <div><dt>Objetivo</dt><dd>Una app de idiomas que corrige como un tutor.</dd></div>
+                <div><dt>Alcance</dt><dd>Landing, lista de espera y lecciones.</dd></div>
+                <div>
+                  <dt>Criterios</dt>
+                  <dd>
+                    <ul class="spec-checks">
+                      <li>Validación en servidor</li>
+                      <li>Correo de confirmación</li>
+                      <li>Despliegue en Vercel</li>
+                    </ul>
+                  </dd>
+                </div>
+              </dl>
+              <div class="spec-foot"><span>SDD / spec-driven development</span><span>01 / 04</span></div>
+            </div>
+            <figcaption>Fig. 2. The spec behind the product.</figcaption>
+          </figure>
+        </article>
+
+        <!-- GlassEffectContainer equivalent: shared plate, controlled spacing, union-like hover. -->
+        <div class="glass-container tiles" id="project-tiles">
+          <a class="tile interactive" href="https://github.com/dnarino/Meeting_Hub" target="_blank" rel="noopener noreferrer">
+            <div class="tile-copy">
+              <h3 class="accentable">Meeting Hub</h3>
+              <p>Turns recordings into reviewed summaries, reports, and preview-only follow-ups, with human approval at every step.</p>
+              <p class="tile-stack">Python, Streamlit, Whisper, Claude</p>
+            </div>
+            <div class="tile-figure" aria-hidden="true">
+              <span class="fig-label">meeting_0412.wav</span>
+              <div class="waveform">
+                <i style="--h:30%"></i><i style="--h:62%"></i><i style="--h:44%"></i><i style="--h:88%"></i><i style="--h:56%"></i><i style="--h:74%"></i><i style="--h:38%"></i><i style="--h:96%"></i><i style="--h:52%"></i><i style="--h:70%"></i><i style="--h:34%"></i><i style="--h:58%"></i><i style="--h:82%"></i><i style="--h:46%"></i><i style="--h:64%"></i><i style="--h:28%"></i>
+              </div>
+              <span class="fig-note">Summary ready ✓</span>
+            </div>
+          </a>
+
+          <a class="tile interactive" href="https://github.com/dnarino/metar-reader" target="_blank" rel="noopener noreferrer">
+            <div class="tile-copy">
+              <h3 class="accentable">METAR Reader</h3>
+              <p>Decodes cryptic aviation weather reports into a plain-English briefing, with flight category, runway winds, and density altitude.</p>
+              <p class="tile-stack">Flask, Python, NOAA API</p>
+            </div>
+            <div class="tile-figure" aria-hidden="true">
+              <div class="metar-head"><span class="fig-label">KJFK</span><span class="fig-tag">VFR</span></div>
+              <p class="metar-temp">12°</p>
+              <p class="metar-line">Overcast, 2,400 ft</p>
+              <p class="metar-line">Wind 23 mph NNE</p>
+              <p class="metar-line">Visibility 10 mi</p>
+            </div>
+          </a>
+
+          <a class="tile interactive" href="https://github.com/dnarino/RestaurantSimilaritySearch_RAG" target="_blank" rel="noopener noreferrer">
+            <div class="tile-copy">
+              <h3 class="accentable">Restaurant Vector Search</h3>
+              <p>Semantic search over restaurant menus using ChromaDB, local embeddings, and Pydantic-validated data, with a tidy CLI.</p>
+              <p class="tile-stack">ChromaDB, RAG, Pydantic, Hugging Face</p>
+            </div>
+            <div class="tile-figure" aria-hidden="true">
+              <p class="fig-query">spicy vegetarian under 600 kcal</p>
+              <div class="fig-result"><span>0.94</span><b>Charred corn tacos</b><i>480</i></div>
+              <div class="fig-result"><span>0.89</span><b>Roasted pepper bowl</b><i>520</i></div>
+              <div class="fig-result"><span>0.86</span><b>Green curry noodles</b><i>590</i></div>
+            </div>
+          </a>
+
+          <a class="tile interactive" href="https://github.com/dnarino/code_review_crew" target="_blank" rel="noopener noreferrer">
+            <div class="tile-copy">
+              <h3 class="accentable">Code Review Crew</h3>
+              <p>A multi-agent review pipeline that checks logic, style, and security before making a go / no-go call.</p>
+              <p class="tile-stack">CrewAI, Agents, Python</p>
+            </div>
+            <div class="tile-figure" aria-hidden="true">
+              <div class="agent done"><span>Logic</span><b>✓</b></div>
+              <div class="agent done"><span>Style</span><b>✓</b></div>
+              <div class="agent active"><span>Security</span><b>…</b></div>
+              <div class="agent"><span>Go / no-go</span><b></b></div>
+            </div>
+          </a>
+        </div>
+
+        <div class="more-row">
+          <p><strong>19 public repositories</strong>, from deep-research crews to sales pipelines.</p>
+          <a class="glass-btn interactive" href="https://github.com/dnarino?tab=repositories" target="_blank" rel="noopener noreferrer">Browse GitHub</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SERVICES ================= -->
+    <section class="section services" id="services">
+      <div class="shell">
+        <header class="section-head">
+          <div>
+            <p class="section-kicker">What I do</p>
+            <h2 class="accentable">One engineer,<br><em>the whole stack.</em></h2>
+          </div>
+          <p>I plug in where product and AI meet, and stay until it's deployed, documented, and maintainable.</p>
+        </header>
+
+        <div class="services-panel glass rect">
+          <div class="service-row">
+            <h3 class="accentable">Product engineering</h3>
+            <p>Typed front ends, clean APIs, auth, data models, and deployments. Built to be fast, accessible, and easy to hand over.</p>
+            <p class="service-tools">TypeScript, React, Next.js, FastAPI, Postgres, Supabase</p>
+          </div>
+          <div class="service-row">
+            <h3 class="accentable">Agentic systems</h3>
+            <p>Multi-agent workflows that research, plan, review, and report. Tool use, guardrails, and human review where it matters.</p>
+            <p class="service-tools">LangChain, LangGraph, CrewAI, OpenAI, Claude</p>
+          </div>
+          <div class="service-row">
+            <h3 class="accentable">Retrieval</h3>
+            <p>Ingestion, embeddings, retrieval, citations, and evaluations that hold up outside a demo.</p>
+            <p class="service-tools">ChromaDB, pgvector, embeddings, evals</p>
+          </div>
+          <div class="service-row">
+            <h3 class="accentable">Spec-driven delivery</h3>
+            <p>A documented path from idea to production: spec, plan, tasks, build, validate. Fewer surprises, better handoffs.</p>
+            <p class="service-tools">SDD, Playwright, Vitest, CI</p>
+          </div>
+        </div>
+
+        <div class="process">
+          <div class="process-head">
+            <h3>How I work</h3>
+            <p>Spec, plan, build, validate. The same loop on every project.</p>
+          </div>
+          <ol class="glass-container steps">
+            <li class="step interactive"><span>01</span><h4>Spec</h4><p>What and why, before how.</p></li>
+            <li class="step interactive"><span>02</span><h4>Plan</h4><p>Stack, data model, boundaries.</p></li>
+            <li class="step interactive"><span>03</span><h4>Build</h4><p>Small tasks, tested as we go.</p></li>
+            <li class="step interactive"><span>04</span><h4>Validate</h4><p>Every requirement checked.</p></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+    <section class="section about" id="about">
+      <div class="shell">
+        <div class="about-panel glass rect">
+          <figure class="portrait">
+            <img src="assets/avatar.jpg" alt="Portrait of David Salinas" width="460" height="460" loading="lazy" decoding="async">
+            <figcaption>David Salinas, Bogotá.</figcaption>
+          </figure>
+          <div class="about-copy">
+            <p class="section-kicker">About</p>
+            <h2 class="accentable">Engineer first.<br><em>AI-native by default.</em></h2>
+            <p>I'm David Salinas, a full-stack developer from Colombia. I build web products and AI systems for teams that want to move quickly without breaking trust.</p>
+            <p>My work sits where product engineering meets applied AI: TypeScript and Python, React and FastAPI, LangChain and CrewAI, vector databases, and the occasional Flask app. I care about the boring parts too: validation, tests, accessibility, and a deploy that doesn't wake anyone up.</p>
+            <p>I also write about spec-driven development, a simple documented workflow for building with AI agents without losing the plot. It's how I ship my own projects.</p>
+            <dl class="facts">
+              <div><dt>Based in</dt><dd>Bogotá, Colombia</dd></div>
+              <div><dt>Languages</dt><dd>English, <span lang="es">Español</span></dd></div>
+              <div><dt>Focus</dt><dd>Full-stack, applied AI</dd></div>
+              <div><dt>Building</dt><dd>LinguApp</dd></div>
+            </dl>
+            <div class="about-links glass-container">
+              <a class="glass-btn interactive" href="https://github.com/dnarino" target="_blank" rel="noopener noreferrer">GitHub</a>
+              <a class="glass-btn interactive" href="https://www.linkedin.com/in/dnarinos/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+              <a class="glass-btn interactive" href="https://github.com/dnarino/sdd" target="_blank" rel="noopener noreferrer">The SDD repo</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section class="contact" id="contact">
+      <div class="shell">
+        <!-- .prominent = the .glassProminent equivalent: tinted, own background, not part of a shared plate. -->
+        <div class="contact-panel prominent">
+          <p class="section-kicker">Contact</p>
+          <h2 class="accentable">Have something<br><em>worth building?</em></h2>
+          <p>Tell me what you're working on: a product to ship, an agent to build, or a retrieval system that needs to actually work.</p>
+          <a class="contact-email" href="mailto:dnarino@gmail.com?subject=Let%27s%20build%20something">dnarino@gmail.com</a>
+          <div class="contact-links">
+            <a href="https://www.linkedin.com/in/dnarinos/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="https://github.com/dnarino" target="_blank" rel="noopener noreferrer">GitHub</a>
+          </div>
+          <p class="contact-note"><span class="live-dot" aria-hidden="true"></span>Open to select projects</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="colophon">
+    <div class="shell colophon-grid">
+      <div>
+        <p class="colophon-name accentable">David Salinas<span class="dot">.</span></p>
+        <p>Full-stack developer and AI engineer in Bogotá, Colombia.</p>
+      </div>
+      <p>Liquid Glass edition. Built with HTML, CSS, and a little JavaScript — no frameworks.</p>
+      <div class="colophon-meta">
+        <div class="colophon-links">
+          <a href="https://github.com/dnarino" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://www.linkedin.com/in/dnarinos/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="#top">Top</a>
+        </div>
+        <p>© <span id="year">2026</span> <span class="colophon-clock"><span id="clock">--:--</span> Bogotá</span></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

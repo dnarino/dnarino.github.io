@@ -6,6 +6,13 @@
       "skillPath": "skills/frontend-design/SKILL.md",
       "source": "anthropics/skills",
       "sourceType": "github"
+    },
+    "liquid-glass-design": {
+      "commit": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+      "computedHash": "2f9186dd3f5f8a9f480e90986c926aac0f3584f67b7dc9f20d90ddb874745b8f",
+      "skillPath": "skills/liquid-glass-design/SKILL.md",
+      "source": "affaan-m/ECC",
+      "sourceType": "github"
     }
   },
   "version": 2
